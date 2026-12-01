@@ -1,0 +1,21 @@
+{
+  "protocol": {
+    "source_modalities": ["GM", "WM", "FDG-PET"],
+    "split_sizes": {"train": 669, "val": 144, "test": 144},
+    "note": "Values from the completed controlled experiments reported in Table 4."
+  },
+  "models": {
+    "Three-modal feature concatenation": {
+      "accuracy": 0.6597,
+      "macro_f1": 0.6663
+    },
+    "Single-layer cross-attention": {
+      "accuracy": 0.6458,
+      "macro_f1": 0.6456
+    },
+    "TriModalHCAFNet": {
+      "accuracy": 0.7361111111111112,
+      "macro_f1": 0.7417989417989418
+    }
+  }
+}

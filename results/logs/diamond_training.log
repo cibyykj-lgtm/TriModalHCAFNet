@@ -1,0 +1,506 @@
+nohup: ignoring input
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+类别权重: [1.0324074029922485, 0.8352059721946716, 1.1989247798919678]
+{"epoch": 1, "seconds": 100.79823279380798, "train_loss": 1.414516420107786, "train_acc": 0.351270553064275, "val_loss": 1.0980318867497973, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 2, "seconds": 82.7178328037262, "train_loss": 1.2333331954497035, "train_acc": 0.3841554559043348, "val_loss": 1.1225568569368787, "val_acc": 0.3263888888888889, "val_macro_f1": 0.16404886561954626}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 3, "seconds": 85.09537196159363, "train_loss": 1.232945950843828, "train_acc": 0.36472346786248133, "val_loss": 1.1049405042495992, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 4, "seconds": 81.93452954292297, "train_loss": 1.165230245556354, "train_acc": 0.34977578475336324, "val_loss": 1.3381495492325888, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 5, "seconds": 87.33770489692688, "train_loss": 1.169260243084755, "train_acc": 0.375186846038864, "val_loss": 1.1272664471632905, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 6, "seconds": 92.45451021194458, "train_loss": 1.1630798135014035, "train_acc": 0.3662182361733931, "val_loss": 1.0968449835975964, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 7, "seconds": 84.50524616241455, "train_loss": 1.1848107795989744, "train_acc": 0.40508221225710017, "val_loss": 1.1226833288868268, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 8, "seconds": 82.61323690414429, "train_loss": 1.173351584305856, "train_acc": 0.3811659192825112, "val_loss": 1.1517687468892999, "val_acc": 0.2777777777777778, "val_macro_f1": 0.14492753623188406}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 9, "seconds": 80.54201769828796, "train_loss": 1.1399368655788524, "train_acc": 0.34678624813153963, "val_loss": 1.0968845470084085, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 10, "seconds": 84.27978229522705, "train_loss": 1.1725007314763973, "train_acc": 0.3811659192825112, "val_loss": 1.2178455446329381, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 11, "seconds": 71.01928186416626, "train_loss": 1.1977615356890787, "train_acc": 0.39162929745889385, "val_loss": 1.0982787013053894, "val_acc": 0.375, "val_macro_f1": 0.25925925925925924}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 12, "seconds": 81.48866510391235, "train_loss": 1.1532513083631148, "train_acc": 0.37070254110612855, "val_loss": 1.2671543041037188, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 13, "seconds": 79.73529171943665, "train_loss": 1.1898463457956443, "train_acc": 0.3901345291479821, "val_loss": 1.0955924251013331, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 14, "seconds": 89.49158811569214, "train_loss": 1.1623913500519254, "train_acc": 0.3901345291479821, "val_loss": 1.4236412787189086, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 15, "seconds": 84.48101735115051, "train_loss": 1.1723386239934217, "train_acc": 0.3632286995515695, "val_loss": 1.1209533789919481, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 16, "seconds": 84.3358371257782, "train_loss": 1.1985628727394726, "train_acc": 0.38714499252615847, "val_loss": 1.7458516288962629, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 17, "seconds": 81.67711806297302, "train_loss": 1.1678918849103297, "train_acc": 0.38863976083707025, "val_loss": 1.2775858711037371, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 18, "seconds": 83.7643084526062, "train_loss": 1.2053579419004898, "train_acc": 0.3976083707025411, "val_loss": 1.1502192616462708, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 19, "seconds": 81.44750881195068, "train_loss": 1.1746172533887027, "train_acc": 0.3976083707025411, "val_loss": 1.1018559597432613, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 20, "seconds": 82.78713774681091, "train_loss": 1.1733132727744868, "train_acc": 0.41853512705530643, "val_loss": 1.1336545393698745, "val_acc": 0.3958333333333333, "val_macro_f1": 0.1890547263681592}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 21, "seconds": 86.15233874320984, "train_loss": 1.1698182684512772, "train_acc": 0.40059790732436473, "val_loss": 1.0607377431458898, "val_acc": 0.4930555555555556, "val_macro_f1": 0.4511649652215626}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 22, "seconds": 85.68752837181091, "train_loss": 1.1404524850471138, "train_acc": 0.4319880418535127, "val_loss": 1.1831905997047822, "val_acc": 0.4027777777777778, "val_macro_f1": 0.2152188552188552}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 23, "seconds": 84.52375841140747, "train_loss": 1.1606755159539135, "train_acc": 0.44095665171898357, "val_loss": 1.0671312181899946, "val_acc": 0.4861111111111111, "val_macro_f1": 0.3885545348959983}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 24, "seconds": 84.5104603767395, "train_loss": 1.1367170869502252, "train_acc": 0.43946188340807174, "val_loss": 1.1981285392410226, "val_acc": 0.4652777777777778, "val_macro_f1": 0.35175016383070074}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 25, "seconds": 80.8972818851471, "train_loss": 1.1425450163126347, "train_acc": 0.4514200298953662, "val_loss": 1.1236339348057907, "val_acc": 0.4513888888888889, "val_macro_f1": 0.4315001815001815}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 26, "seconds": 78.82764077186584, "train_loss": 1.1278028029319238, "train_acc": 0.4588938714499253, "val_loss": 1.2510769110586908, "val_acc": 0.4583333333333333, "val_macro_f1": 0.4084793668739401}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 27, "seconds": 78.9198579788208, "train_loss": 1.1400301201639331, "train_acc": 0.4693572496263079, "val_loss": 1.1702303300715156, "val_acc": 0.4722222222222222, "val_macro_f1": 0.35327635327635326}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 28, "seconds": 80.5213475227356, "train_loss": 1.1502190173919604, "train_acc": 0.45440956651718983, "val_loss": 1.1708307355228398, "val_acc": 0.4930555555555556, "val_macro_f1": 0.42140591820413115}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 29, "seconds": 79.09087014198303, "train_loss": 1.1509202783328714, "train_acc": 0.47384155455904337, "val_loss": 1.1707128841016028, "val_acc": 0.4930555555555556, "val_macro_f1": 0.441216082392553}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 30, "seconds": 81.67272567749023, "train_loss": 1.1565666132354593, "train_acc": 0.47234678624813153, "val_loss": 1.109426101255748, "val_acc": 0.4375, "val_macro_f1": 0.3920781295523918}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 31, "seconds": 81.11421537399292, "train_loss": 1.170057490178466, "train_acc": 0.47384155455904337, "val_loss": 1.2018683885948525, "val_acc": 0.4652777777777778, "val_macro_f1": 0.38480006161977043}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 32, "seconds": 78.71505570411682, "train_loss": 1.1242628404021442, "train_acc": 0.484304932735426, "val_loss": 1.1012675950510635, "val_acc": 0.4791666666666667, "val_macro_f1": 0.4252840295143712}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 33, "seconds": 80.72705483436584, "train_loss": 1.146186310926004, "train_acc": 0.5052316890881914, "val_loss": 1.278356805236803, "val_acc": 0.4791666666666667, "val_macro_f1": 0.38955868736532556}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 34, "seconds": 93.68466448783875, "train_loss": 1.1328920528671311, "train_acc": 0.49327354260089684, "val_loss": 1.071961700088448, "val_acc": 0.4791666666666667, "val_macro_f1": 0.4368090483285452}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 35, "seconds": 77.36604857444763, "train_loss": 1.158098573508284, "train_acc": 0.47234678624813153, "val_loss": 1.0800954701585903, "val_acc": 0.4722222222222222, "val_macro_f1": 0.4491638607575738}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 36, "seconds": 87.95622086524963, "train_loss": 1.153242454667797, "train_acc": 0.452914798206278, "val_loss": 1.0802680092553298, "val_acc": 0.4097222222222222, "val_macro_f1": 0.3415784479025586}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 37, "seconds": 93.28398156166077, "train_loss": 1.1194023209302415, "train_acc": 0.47234678624813153, "val_loss": 1.2929737242973514, "val_acc": 0.4375, "val_macro_f1": 0.38474848597206773}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 38, "seconds": 84.62715339660645, "train_loss": 1.1415206653654844, "train_acc": 0.49028400597907323, "val_loss": 1.1449664007458422, "val_acc": 0.4652777777777778, "val_macro_f1": 0.4133743049458589}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 39, "seconds": 84.82400584220886, "train_loss": 1.1291711295666715, "train_acc": 0.5127055306427504, "val_loss": 1.1748209951652422, "val_acc": 0.4791666666666667, "val_macro_f1": 0.40176830966304644}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 40, "seconds": 83.65005350112915, "train_loss": 1.1268673409528263, "train_acc": 0.5082212257100149, "val_loss": 1.1190545948015318, "val_acc": 0.5, "val_macro_f1": 0.463079055775685}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 41, "seconds": 84.78990745544434, "train_loss": 1.1201981742642206, "train_acc": 0.5142002989536621, "val_loss": 1.2956768303281732, "val_acc": 0.4236111111111111, "val_macro_f1": 0.4136346097693238}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 42, "seconds": 81.69345712661743, "train_loss": 1.1341094177979167, "train_acc": 0.5082212257100149, "val_loss": 1.156400890606973, "val_acc": 0.4930555555555556, "val_macro_f1": 0.4273544394026321}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 43, "seconds": 82.54396462440491, "train_loss": 1.1180803885374369, "train_acc": 0.5127055306427504, "val_loss": 1.188189121377137, "val_acc": 0.4861111111111111, "val_macro_f1": 0.47308943779532014}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 44, "seconds": 82.14541578292847, "train_loss": 1.0976646469268385, "train_acc": 0.5560538116591929, "val_loss": 1.2130645875715547, "val_acc": 0.5208333333333334, "val_macro_f1": 0.49099597828411384}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 45, "seconds": 78.70108246803284, "train_loss": 1.1205531002338336, "train_acc": 0.5396113602391629, "val_loss": 1.1104565958182018, "val_acc": 0.4930555555555556, "val_macro_f1": 0.47840555479327906}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 46, "seconds": 84.43217325210571, "train_loss": 1.0998447663491795, "train_acc": 0.5276532137518685, "val_loss": 1.241366556328204, "val_acc": 0.5277777777777778, "val_macro_f1": 0.4905687421167297}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 47, "seconds": 81.13245487213135, "train_loss": 1.1305647196612907, "train_acc": 0.5261584454409567, "val_loss": 1.1110111492582493, "val_acc": 0.4930555555555556, "val_macro_f1": 0.4575721092762873}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 48, "seconds": 78.95897102355957, "train_loss": 1.1025477815948437, "train_acc": 0.5530642750373692, "val_loss": 1.285436853973402, "val_acc": 0.5069444444444444, "val_macro_f1": 0.45191315346354105}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 49, "seconds": 85.37415838241577, "train_loss": 1.103374508776116, "train_acc": 0.5455904334828101, "val_loss": 1.1505812529681458, "val_acc": 0.5069444444444444, "val_macro_f1": 0.496173093906388}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 50, "seconds": 85.03053021430969, "train_loss": 1.0939878511767394, "train_acc": 0.5321375186846039, "val_loss": 1.1184835819941428, "val_acc": 0.5416666666666666, "val_macro_f1": 0.531818330231495}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 51, "seconds": 86.39635825157166, "train_loss": 1.0676729455924354, "train_acc": 0.5650224215246636, "val_loss": 1.08619958979802, "val_acc": 0.5555555555555556, "val_macro_f1": 0.5446520632114976}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 52, "seconds": 87.1758508682251, "train_loss": 1.0321822711482354, "train_acc": 0.5754857997010463, "val_loss": 1.1597052476265364, "val_acc": 0.5486111111111112, "val_macro_f1": 0.5289760348583878}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 53, "seconds": 85.19684791564941, "train_loss": 1.0759840248144261, "train_acc": 0.5411061285500748, "val_loss": 1.1240472674576774, "val_acc": 0.5347222222222222, "val_macro_f1": 0.5309939233989867}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 54, "seconds": 83.23359894752502, "train_loss": 1.0668073449790567, "train_acc": 0.5695067264573991, "val_loss": 1.0727956041486726, "val_acc": 0.5694444444444444, "val_macro_f1": 0.558484446410143}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 55, "seconds": 85.89502143859863, "train_loss": 1.056178722413666, "train_acc": 0.5635276532137519, "val_loss": 1.255262418753571, "val_acc": 0.5208333333333334, "val_macro_f1": 0.490123181842927}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 56, "seconds": 83.99064612388611, "train_loss": 1.0682051657115754, "train_acc": 0.5844544095665172, "val_loss": 1.0787172231616244, "val_acc": 0.5694444444444444, "val_macro_f1": 0.5539587429794938}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 57, "seconds": 89.75500011444092, "train_loss": 1.0682478729741278, "train_acc": 0.5710014947683109, "val_loss": 1.0918326041557722, "val_acc": 0.5486111111111112, "val_macro_f1": 0.5356347717323328}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 58, "seconds": 96.63267827033997, "train_loss": 1.0519870603610226, "train_acc": 0.5844544095665172, "val_loss": 1.175831759038071, "val_acc": 0.5416666666666666, "val_macro_f1": 0.5059779523289017}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 59, "seconds": 91.4260265827179, "train_loss": 1.031321661755643, "train_acc": 0.5904334828101644, "val_loss": 1.1882462938212686, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5081851481851482}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 60, "seconds": 91.33235716819763, "train_loss": 1.0567214952723327, "train_acc": 0.5635276532137519, "val_loss": 1.0575927550800972, "val_acc": 0.5625, "val_macro_f1": 0.5411651482430406}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 61, "seconds": 97.26988983154297, "train_loss": 1.052565589391241, "train_acc": 0.585949177877429, "val_loss": 1.0855618715286255, "val_acc": 0.5694444444444444, "val_macro_f1": 0.5388641975308642}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 62, "seconds": 84.34322094917297, "train_loss": 1.056928079558595, "train_acc": 0.5814648729446936, "val_loss": 1.0444524849040642, "val_acc": 0.5208333333333334, "val_macro_f1": 0.4932205737159297}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 63, "seconds": 78.86403107643127, "train_loss": 1.0572269251305604, "train_acc": 0.5769805680119582, "val_loss": 1.2267408735222287, "val_acc": 0.4513888888888889, "val_macro_f1": 0.42457453301538634}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 64, "seconds": 81.79531931877136, "train_loss": 1.0656865511551745, "train_acc": 0.5739910313901345, "val_loss": 1.068210986856785, "val_acc": 0.5555555555555556, "val_macro_f1": 0.5345598845598846}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 65, "seconds": 83.54380655288696, "train_loss": 1.0356251290026266, "train_acc": 0.57847533632287, "val_loss": 1.0608145248972707, "val_acc": 0.5486111111111112, "val_macro_f1": 0.5126419156666213}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 66, "seconds": 79.48034119606018, "train_loss": 1.017182769239929, "train_acc": 0.593423019431988, "val_loss": 1.0958588873553607, "val_acc": 0.5208333333333334, "val_macro_f1": 0.5015262280364242}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 67, "seconds": 81.29133701324463, "train_loss": 1.0131992853186769, "train_acc": 0.5874439461883408, "val_loss": 1.1157534916160836, "val_acc": 0.5416666666666666, "val_macro_f1": 0.5176236387056482}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 68, "seconds": 82.38611149787903, "train_loss": 0.9987628942380572, "train_acc": 0.600896860986547, "val_loss": 1.0903368279751804, "val_acc": 0.5902777777777778, "val_macro_f1": 0.557150451887294}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 69, "seconds": 80.71499013900757, "train_loss": 1.0015860127093013, "train_acc": 0.5889387144992526, "val_loss": 1.0985436292572155, "val_acc": 0.5347222222222222, "val_macro_f1": 0.5334881283213885}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 70, "seconds": 81.64629030227661, "train_loss": 0.9732806959004324, "train_acc": 0.6337817638266069, "val_loss": 1.1126134467000763, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5201449739339395}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 71, "seconds": 81.37330341339111, "train_loss": 0.9585038641153073, "train_acc": 0.6367713004484304, "val_loss": 1.0990348752174113, "val_acc": 0.5347222222222222, "val_macro_f1": 0.5230352303523035}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 72, "seconds": 82.09112286567688, "train_loss": 0.9802103871187287, "train_acc": 0.6143497757847534, "val_loss": 1.2198143685236573, "val_acc": 0.5347222222222222, "val_macro_f1": 0.5168482941991536}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 73, "seconds": 77.226158618927, "train_loss": 0.9668147146078147, "train_acc": 0.624813153961136, "val_loss": 1.1581634649386008, "val_acc": 0.5, "val_macro_f1": 0.48844537815126055}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 74, "seconds": 78.93298482894897, "train_loss": 0.9666274023563872, "train_acc": 0.6128550074738416, "val_loss": 1.2840776943291228, "val_acc": 0.5208333333333334, "val_macro_f1": 0.47620332066317844}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 75, "seconds": 78.34613919258118, "train_loss": 0.9900445285043018, "train_acc": 0.6367713004484304, "val_loss": 1.129957740712497, "val_acc": 0.5347222222222222, "val_macro_f1": 0.50173589441324}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 76, "seconds": 78.78465390205383, "train_loss": 0.9275345117165547, "train_acc": 0.6681614349775785, "val_loss": 1.1296611856669188, "val_acc": 0.5347222222222222, "val_macro_f1": 0.5256489319062982}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 77, "seconds": 80.35782074928284, "train_loss": 0.9317691173120465, "train_acc": 0.656203288490284, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 78, "seconds": 84.79452776908875, "train_loss": 0.9081095594506271, "train_acc": 0.6532137518684604, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 79, "seconds": 85.75901436805725, "train_loss": 0.8991518738291189, "train_acc": 0.6517189835575485, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 80, "seconds": 85.36564469337463, "train_loss": 0.885106736167664, "train_acc": 0.6606875934230194, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 81, "seconds": 84.68247032165527, "train_loss": 0.9305864194761655, "train_acc": 0.6457399103139013, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 82, "seconds": 86.07416033744812, "train_loss": 0.9323052204421461, "train_acc": 0.6442451420029895, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 83, "seconds": 86.59549760818481, "train_loss": 0.8988376783014947, "train_acc": 0.6666666666666666, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 84, "seconds": 85.00988054275513, "train_loss": 0.887996070699485, "train_acc": 0.6771300448430493, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 85, "seconds": 83.42803573608398, "train_loss": 0.9096917401113852, "train_acc": 0.6621823617339312, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 86, "seconds": 85.39059543609619, "train_loss": 0.9218905152716801, "train_acc": 0.6651718983557549, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 87, "seconds": 85.35938382148743, "train_loss": 0.9127502203076766, "train_acc": 0.6576980568011959, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{"epoch": 88, "seconds": 83.348628282547, "train_loss": 0.9257979959204949, "train_acc": 0.6591928251121076, "val_loss": 1.0854358575824234, "val_acc": 0.5277777777777778, "val_macro_f1": 0.5219078006765003}
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:291: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+/root/autodl-tmp/transformer_exp/TriModalHCAFNet_论文代码/third_party/DiaMond/src/DiaMond.py:20: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.amp_enabled):
+{
+  "model": "diamond",
+  "adaptation": "GM+PET official DiaMond architecture",
+  "seed": 42,
+  "best_epoch": 68,
+  "n_test": 144,
+  "test_acc": 0.5833333333333334,
+  "test_macro_f1": 0.5782483027492101,
+  "confusion_matrix": [
+    [
+      25,
+      22,
+      0
+    ],
+    [
+      14,
+      42,
+      1
+    ],
+    [
+      9,
+      14,
+      17
+    ]
+  ],
+  "classification_report": {
+    "CN": {
+      "precision": 0.5208333333333334,
+      "recall": 0.5319148936170213,
+      "f1-score": 0.5263157894736842,
+      "support": 47.0
+    },
+    "MCI": {
+      "precision": 0.5384615384615384,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.6222222222222222,
+      "support": 57.0
+    },
+    "AD": {
+      "precision": 0.9444444444444444,
+      "recall": 0.425,
+      "f1-score": 0.5862068965517241,
+      "support": 40.0
+    },
+    "accuracy": 0.5833333333333334,
+    "macro avg": {
+      "precision": 0.6679131054131053,
+      "recall": 0.5645856662933931,
+      "f1-score": 0.5782483027492101,
+      "support": 144.0
+    },
+    "weighted avg": {
+      "precision": 0.6454809176163343,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.580915171069436,
+      "support": 144.0
+    }
+  },
+  "parameters": 33435215
+}

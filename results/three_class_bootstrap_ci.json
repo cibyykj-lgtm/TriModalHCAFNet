@@ -1,0 +1,14 @@
+{
+  "n_test": 144,
+  "bootstrap_replicates": 10000,
+  "seed": 42,
+  "method": "subject-level nonparametric bootstrap with percentile intervals",
+  "ece_5_bins": 0.06930729961796184,
+  "metrics": {
+    "ACC": {"estimate": 0.7361111111111112, "ci_low": 0.6597222222222222, "ci_high": 0.8055555555555556},
+    "Macro-F1": {"estimate": 0.7417989417989418, "ci_low": 0.6654265754631111, "ci_high": 0.809824150457556},
+    "CN recall": {"estimate": 0.7021276595744681, "ci_low": 0.5714285714285714, "ci_high": 0.8276108374384232},
+    "MCI recall": {"estimate": 0.7894736842105263, "ci_low": 0.6785714285714286, "ci_high": 0.8909090909090909},
+    "AD recall": {"estimate": 0.7, "ci_low": 0.5517241379310345, "ci_high": 0.8378596338273754}
+  }
+}

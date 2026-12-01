@@ -1,0 +1,60 @@
+{
+  "model": "diamond",
+  "adaptation": "GM+PET official DiaMond architecture",
+  "seed": 42,
+  "best_epoch": 68,
+  "n_test": 144,
+  "test_acc": 0.5833333333333334,
+  "test_macro_f1": 0.5782483027492101,
+  "confusion_matrix": [
+    [
+      25,
+      22,
+      0
+    ],
+    [
+      14,
+      42,
+      1
+    ],
+    [
+      9,
+      14,
+      17
+    ]
+  ],
+  "classification_report": {
+    "CN": {
+      "precision": 0.5208333333333334,
+      "recall": 0.5319148936170213,
+      "f1-score": 0.5263157894736842,
+      "support": 47.0
+    },
+    "MCI": {
+      "precision": 0.5384615384615384,
+      "recall": 0.7368421052631579,
+      "f1-score": 0.6222222222222222,
+      "support": 57.0
+    },
+    "AD": {
+      "precision": 0.9444444444444444,
+      "recall": 0.425,
+      "f1-score": 0.5862068965517241,
+      "support": 40.0
+    },
+    "accuracy": 0.5833333333333334,
+    "macro avg": {
+      "precision": 0.6679131054131053,
+      "recall": 0.5645856662933931,
+      "f1-score": 0.5782483027492101,
+      "support": 144.0
+    },
+    "weighted avg": {
+      "precision": 0.6454809176163343,
+      "recall": 0.5833333333333334,
+      "f1-score": 0.580915171069436,
+      "support": 144.0
+    }
+  },
+  "parameters": 33435215
+}

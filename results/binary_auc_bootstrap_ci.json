@@ -1,0 +1,41 @@
+{
+  "CN_AD": {
+    "task": "CN vs AD",
+    "n": 87,
+    "n_negative": 47,
+    "n_positive": 40,
+    "auc": 0.9739361702127659,
+    "auc_ci95_percentile": [
+      0.9425398936170213,
+      0.9946808510638299
+    ],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260905
+  },
+  "CN_MCI": {
+    "task": "CN vs MCI",
+    "n": 104,
+    "n_negative": 47,
+    "n_positive": 57,
+    "auc": 0.8439716312056738,
+    "auc_ci95_percentile": [
+      0.7644643523702873,
+      0.9137737961926091
+    ],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260905
+  },
+  "AD_MCI": {
+    "task": "AD vs MCI",
+    "n": 97,
+    "n_negative": 40,
+    "n_positive": 57,
+    "auc": 0.8192982456140351,
+    "auc_ci95_percentile": [
+      0.712280701754386,
+      0.9105372807017543
+    ],
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260905
+  }
+}

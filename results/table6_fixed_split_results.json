@@ -1,0 +1,17 @@
+{
+  "protocol": {
+    "cohort": "ADNI",
+    "split_sizes": {"train": 669, "validation": 144, "test": 144},
+    "clinical_variables_used": false,
+    "selection": "training/validation only; fixed test set evaluated after model selection",
+    "caution": "DiaMond uses GM+FDG-PET according to its two-modality architecture; the other rows use GM+WM+FDG-PET."
+  },
+  "rows": [
+    {"method": "PCA + multinomial logistic regression", "inputs": "GM+WM+FDG-PET", "acc": 0.6666666666666666, "macro_f1": 0.6684049798150076, "source": "results/same_data_baselines/same_data_baseline_results.json"},
+    {"method": "PCA + RBF-SVM", "inputs": "GM+WM+FDG-PET", "acc": 0.625, "macro_f1": 0.6368257721294518, "source": "results/same_data_baselines/same_data_baseline_results.json"},
+    {"method": "3D CNN (three-modal feature concatenation)", "inputs": "GM+WM+FDG-PET", "acc": 0.6597, "macro_f1": 0.6663, "source": "results/internal_deep_baselines.json"},
+    {"method": "3D CNN + single-layer cross-attention", "inputs": "GM+WM+FDG-PET", "acc": 0.6458, "macro_f1": 0.6456, "source": "results/internal_deep_baselines.json"},
+    {"method": "DiaMond (Vision Transformer architecture adaptation)", "inputs": "GM+FDG-PET", "acc": 0.5833333333333334, "macro_f1": 0.5782483027492101, "seed": 42, "best_epoch": 68, "source": "results/transformer_baselines/diamond/test_results.json"},
+    {"method": "TriModalHCAFNet", "inputs": "GM+WM+FDG-PET", "acc": 0.7361111111111112, "macro_f1": 0.7417989417989418, "source": "results/internal_deep_baselines.json"}
+  ]
+}

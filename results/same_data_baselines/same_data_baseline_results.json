@@ -1,0 +1,207 @@
+{
+  "protocol": {
+    "source_modalities": [
+      "GM",
+      "WM",
+      "FDG-PET"
+    ],
+    "feature_representation": "adaptive average pooling to 8^3 per modality and concatenation",
+    "split_sizes": {
+      "train": 669,
+      "val": 144,
+      "test": 144
+    },
+    "selection": "models fitted on train only; hyperparameters selected on validation ACC + macro-F1; test evaluated once",
+    "seed": 42
+  },
+  "models": {
+    "PCA + multinomial logistic regression": {
+      "selected_configuration": "PCA_LogReg_C=0.01",
+      "validation_metrics": {
+        "accuracy": 0.6458333333333334,
+        "macro_f1": 0.6496031746031746,
+        "macro_specificity": 0.8194543192321365,
+        "confusion_matrix": [
+          [
+            32,
+            14,
+            1
+          ],
+          [
+            11,
+            34,
+            12
+          ],
+          [
+            6,
+            7,
+            27
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6684049798150076,
+        "macro_specificity": 0.8315072572093546,
+        "confusion_matrix": [
+          [
+            36,
+            8,
+            3
+          ],
+          [
+            15,
+            33,
+            9
+          ],
+          [
+            5,
+            8,
+            27
+          ]
+        ]
+      }
+    },
+    "PCA + linear SVM": {
+      "selected_configuration": "PCA_LinearSVM_C=1",
+      "validation_metrics": {
+        "accuracy": 0.6597222222222222,
+        "macro_f1": 0.6670945275962491,
+        "macro_specificity": 0.8267506479379924,
+        "confusion_matrix": [
+          [
+            34,
+            11,
+            2
+          ],
+          [
+            18,
+            33,
+            6
+          ],
+          [
+            6,
+            6,
+            28
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.5833333333333334,
+        "macro_f1": 0.5854942354942355,
+        "macro_specificity": 0.7871102117458321,
+        "confusion_matrix": [
+          [
+            33,
+            13,
+            1
+          ],
+          [
+            17,
+            29,
+            11
+          ],
+          [
+            7,
+            11,
+            22
+          ]
+        ]
+      }
+    },
+    "PCA + RBF-SVM": {
+      "selected_configuration": "PCA_RBFSVM_C=1",
+      "validation_metrics": {
+        "accuracy": 0.6111111111111112,
+        "macro_f1": 0.6059383547662788,
+        "macro_specificity": 0.7986496607630628,
+        "confusion_matrix": [
+          [
+            29,
+            15,
+            3
+          ],
+          [
+            10,
+            39,
+            8
+          ],
+          [
+            6,
+            14,
+            20
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.625,
+        "macro_f1": 0.6368257721294518,
+        "macro_specificity": 0.8044621127184227,
+        "confusion_matrix": [
+          [
+            30,
+            16,
+            1
+          ],
+          [
+            19,
+            36,
+            2
+          ],
+          [
+            5,
+            11,
+            24
+          ]
+        ]
+      }
+    },
+    "Random forest": {
+      "selected_configuration": "RandomForest_depth=20",
+      "validation_metrics": {
+        "accuracy": 0.625,
+        "macro_f1": 0.6147226267708196,
+        "macro_specificity": 0.8012060913767277,
+        "confusion_matrix": [
+          [
+            25,
+            19,
+            3
+          ],
+          [
+            8,
+            46,
+            3
+          ],
+          [
+            3,
+            18,
+            19
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.568018779342723,
+        "macro_specificity": 0.7678631111354184,
+        "confusion_matrix": [
+          [
+            23,
+            22,
+            2
+          ],
+          [
+            19,
+            33,
+            5
+          ],
+          [
+            3,
+            13,
+            24
+          ]
+        ]
+      }
+    }
+  }
+}
